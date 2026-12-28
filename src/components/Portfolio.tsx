@@ -62,14 +62,14 @@ export function Portfolio() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div className="max-w-2xl">
             <span className="font-sans text-xs text-slate-400 uppercase tracking-[0.08em] block mb-3">
-              Selected work
+              Design concepts
             </span>
             <h2 className="font-display font-light text-3xl md:text-5xl tracking-tight text-slate-950">
-              Interactive design systems catalog.
+              Explore sample layouts.
             </h2>
           </div>
           <p className="font-sans text-slate-500 max-w-sm text-sm md:text-base leading-relaxed font-light">
-            Toggle categories and highlight specific details using the interactive browser mockup below to witness real architectural performance.
+            These examples show possible styles for a website. <a href="/case-studies/" className="text-blue-700 underline">Read about completed projects</a> for real client work.
           </p>
         </div>
 
