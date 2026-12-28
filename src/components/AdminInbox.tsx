@@ -446,7 +446,7 @@ export function AdminInbox({ onInquiryCountChange }: AdminInboxProps) {
                     </div>
 
                     <a
-                      href={`mailto:${selectedInquiry.email}?subject=dywebixtech Service Quote Receipt #${selectedInquiry.id}`}
+                      href={`mailto:${selectedInquiry.email}?subject=Dywebix Technologies Service Quote Receipt #${selectedInquiry.id}`}
                       className="rounded bg-black hover:bg-slate-900 text-white text-xs font-sans tracking-[0.08em] uppercase py-3.5 px-6 flex items-center justify-center gap-2 cursor-pointer transition-all"
                       id="inq-reply-email-btn"
                     >

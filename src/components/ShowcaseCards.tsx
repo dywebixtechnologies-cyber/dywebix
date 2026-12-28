@@ -41,7 +41,7 @@ export default function ShowcaseCards({ cards }: { cards: ShowcaseCard[] }) {
             <p className="mt-3 text-sm text-white/60 font-light leading-relaxed">{c.text}</p>
           </div>
           <div className="flex items-center gap-1.5 font-sans text-xs uppercase tracking-[0.08em] text-white/70">
-            dywebixtech <ArrowUpRight className="w-3.5 h-3.5" />
+            Dywebix Technologies <ArrowUpRight className="w-3.5 h-3.5" />
           </div>
         </Card>
       ))}

@@ -17,7 +17,7 @@ const SRC_H = 522;
  * Exported so anything else that needs the mark alone — the 3D badge texture,
  * for one — crops from the same numbers instead of guessing its own.
  */
-export const LOGO_MARK_CROP = { x: 72, y: 168, w: 222, h: 172 };
+export const LOGO_MARK_CROP = { x: 58, y: 177, w: 219, h: 151 };
 
 const MARK = LOGO_MARK_CROP;
 
@@ -30,18 +30,20 @@ interface LogoProps {
 }
 
 /**
- * The dywebixtech logo. `mix-blend-multiply` drops the artwork's white plate
+ * The Dywebix Technologies logo. `mix-blend-multiply` drops the artwork's white plate
  * onto the site's #F8F9FA background without needing a cut-out PNG.
  */
 export function Logo({ variant = 'mark', size = 36, className = '' }: LogoProps) {
   if (variant === 'full') {
     return (
-      <img
-        src={logoSrc}
-        alt="dywebixtech"
-        style={{ height: size }}
-        className={`w-auto object-contain mix-blend-multiply ${className}`}
-      />
+      <span role="img" aria-label="Dywebix Technologies"
+        className={`inline-flex shrink-0 items-center gap-2 text-left text-slate-950 ${className}`}>
+        <span aria-hidden="true"><Logo variant="mark" size={size + 6} /></span>
+        <span className="flex flex-col font-display leading-none">
+          <span className="text-[20px] font-bold tracking-tight">Dywebix</span>
+          <span className="mt-1 text-[9px] uppercase font-semibold tracking-[0.17em] text-blue-700">Technologies</span>
+        </span>
+      </span>
     );
   }
 
@@ -51,7 +53,7 @@ export function Logo({ variant = 'mark', size = 36, className = '' }: LogoProps)
   return (
     <span
       role="img"
-      aria-label="dywebixtech"
+      aria-label="Dywebix Technologies"
       style={{
         width: size,
         height: size,

@@ -21,7 +21,7 @@ import { useAuth } from './context/AuthContext';
 // Lazy-loaded so the heavy 3D libraries (three/R3F/drei/rapier) only download
 // when a visitor actually opens the About page — keeps the rest of the site fast.
 const AboutUs = lazy(() => import('./components/AboutUs').then((m) => ({ default: m.AboutUs })));
-import { Clock, Monitor, ShieldCheck, Heart } from 'lucide-react';
+import { Phone, MessageCircle, Instagram, Heart } from 'lucide-react';
 import { Logo } from './components/Logo';
 
 export default function App() {
@@ -181,15 +181,15 @@ export default function App() {
                 <Logo variant="full" size={28} />
               </div>
             </div>
-            <p className="font-sans text-xs text-stone-500 leading-relaxed font-light max-w-sm">
-              An engineering-forward studio dedicated to building high-performance, minimalist web interfaces. Handcrafted logic, clean frameworks, maximum conversions.
+            <p className="font-sans text-xs text-stone-300 leading-relaxed font-light max-w-sm">
+              Dywebix Technologies provides web design, software development and hosting in Salem, Tamil Nadu.
             </p>
           </div>
 
           {/* Quick Sitemap Links (Columns 5-8) */}
           <div className="md:col-span-4 grid grid-cols-2 gap-8">
             <div className="space-y-4">
-              <span className="font-sans text-[11px] uppercase tracking-[0.08em] text-stone-600 font-bold block">NAVIGATION</span>
+              <span className="font-sans text-[11px] uppercase tracking-[0.08em] text-stone-400 font-bold block">NAVIGATION</span>
               <ul className="space-y-2.5 text-xs">
                  <li>
                   <button onClick={() => handleSectionChange('services')} className="hover:text-stone-200 transition-colors cursor-pointer">
@@ -215,31 +215,31 @@ export default function App() {
             </div>
 
             <div className="space-y-4">
-              <span className="font-sans text-[11px] uppercase tracking-[0.08em] text-stone-600 font-bold block">CAPABILITIES</span>
-              <ul className="space-y-2 text-xs font-light text-stone-500">
-                <li>Dynamic React Hooks</li>
-                <li>Tailwind Utility Art</li>
-                <li>Lighthouse 100 Speed</li>
-                <li>Type-Safe Bundles</li>
+              <span className="font-sans text-[11px] uppercase tracking-[0.08em] text-stone-400 font-bold block">CAPABILITIES</span>
+              <ul className="space-y-2 text-xs font-light text-stone-300">
+                <li>Business websites</li>
+                <li>E-commerce stores</li>
+                <li>UI/UX design</li>
+                <li>SaaS development</li>
               </ul>
             </div>
           </div>
 
           {/* Business Hours / Technical Meta (Columns 9-12) */}
           <div className="md:col-span-4 space-y-4">
-            <span className="font-sans text-[11px] uppercase tracking-[0.08em] text-stone-600 font-bold block">STUDIO DETAILS</span>
-            <div className="space-y-3 font-sans text-[10.5px]">
+            <span className="font-sans text-[11px] uppercase tracking-[0.08em] text-stone-400 font-bold block">CONTACT DYWEBIX</span>
+            <div className="space-y-3 font-sans text-xs">
               <div className="flex items-center gap-2">
-                <Clock className="w-3.5 h-3.5 text-stone-600" />
-                <span>Response Time: &lt; 3 Hours</span>
+                <Phone className="w-3.5 h-3.5 text-stone-400" />
+                <a href="tel:+916369109974">+91 63691 09974</a>
               </div>
               <div className="flex items-center gap-2">
-                <Monitor className="w-3.5 h-3.5 text-stone-600" />
-                <span>Hosting: High-velocity CDN</span>
+                <MessageCircle className="w-3.5 h-3.5 text-stone-400" />
+                <a href="https://wa.me/919677834067">WhatsApp +91 96778 34067</a>
               </div>
               <div className="flex items-center gap-2">
-                <ShieldCheck className="w-3.5 h-3.5 text-stone-600" />
-                <span>Licensed: Apache-2.0 Secure</span>
+                <Instagram className="w-3.5 h-3.5 text-stone-400" />
+                <a href="https://www.instagram.com/dywebix.tech/">@dywebix.tech on Instagram</a>
               </div>
             </div>
           </div>
@@ -247,11 +247,11 @@ export default function App() {
         </div>
 
         {/* Copyright Panel */}
-        <div className="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-600">
-          <p>© {new Date().getFullYear()} dywebixtech. All rights reserved.</p>
+        <div className="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+          <p>© {new Date().getFullYear()} Dywebix Technologies. All rights reserved.</p>
           <div className="flex items-center gap-1.5 font-light">
             <span>Made with precision by a</span>
-            <Heart className="w-3.5 h-3.5 text-stone-500 hover:text-stone-200 transition-colors duration-200 scale-100 hover:scale-110 cursor-pointer" />
+            <Heart className="w-3.5 h-3.5 text-stone-300 hover:text-stone-200 transition-colors duration-200 scale-100 hover:scale-110 cursor-pointer" />
             <span>Developer</span>
           </div>
         </div>

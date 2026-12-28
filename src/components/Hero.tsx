@@ -35,12 +35,12 @@ export function Hero({ onSectionChange }: HeroProps) {
   return (
     <section className="relative min-h-screen min-h-[100svh] pt-28 sm:pt-32 pb-16 sm:pb-20 px-6 flex flex-col justify-between overflow-hidden bg-[#F8F9FA]">
       {/* Animated WebGL magic-rings background */}
-      <div className="absolute inset-0 z-0 pointer-events-none [mask-image:radial-gradient(ellipse_72%_72%_at_50%_45%,#000_52%,transparent_88%)]">
+      <div className="absolute inset-0 z-0 pointer-events-none opacity-20 lg:opacity-50 lg:translate-x-[27%] [mask-image:radial-gradient(ellipse_72%_72%_at_50%_45%,#000_52%,transparent_88%)]">
         {showRings && (
         <Suspense fallback={null}>
         <MagicRings
-          color="#A855F7"
-          colorTwo="#6366F1"
+          color="#2486e1"
+          colorTwo="#175fb4"
           ringCount={6}
           speed={1}
           attenuation={10}
@@ -83,10 +83,10 @@ export function Hero({ onSectionChange }: HeroProps) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="font-display font-light text-5xl md:text-7xl lg:text-[5.5rem] tracking-tight text-slate-950 leading-[1.08]"
+            className="font-display font-light text-[clamp(2.4rem,12vw,3rem)] md:text-7xl lg:text-[5.5rem] tracking-tight text-slate-950 leading-[1.08]"
           >
-            Exceptional <span className="font-serif italic font-normal text-slate-500">web building</span> <br className="hidden md:block" />
-            for system visionaries.
+            Web design and <br className="hidden md:block" /><span className="font-serif italic font-normal text-slate-500">development</span>{" "}
+            in Salem.
           </motion.h1>
 
           <motion.p
@@ -95,9 +95,7 @@ export function Hero({ onSectionChange }: HeroProps) {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="font-sans text-slate-600 text-base md:text-lg md:leading-relaxed max-w-2xl font-light"
           >
-            I architect and code pristine, ultra-minimalist frontend experiences.
-            Engineered with lightning-fast React components, breathtaking typography, 
-            and fluid visual layouts built to convert clickers into client advocates.
+            Dywebix Technologies builds business websites, online stores and SaaS platforms. Explore our work or tell us what you want your customers to do online.
           </motion.p>
         </div>
 
@@ -113,14 +111,14 @@ export function Hero({ onSectionChange }: HeroProps) {
             className="flex items-center justify-center gap-3 rounded-full bg-black h-13 px-8 text-white hover:bg-slate-900 font-sans text-xs tracking-[0.08em] uppercase transition-all hover:gap-4 hover:shadow-lg cursor-pointer"
             id="hero-cta-contact"
           >
-            Start Your Builder Planner <ArrowDownRight className="w-4 h-4" />
+            Plan your website <ArrowDownRight className="w-4 h-4" />
           </button>
           <button
             onClick={() => onSectionChange('portfolio')}
             className="flex items-center justify-center gap-3 rounded-full bg-white border border-slate-200 h-13 px-8 text-slate-800 hover:bg-slate-50 font-sans text-xs tracking-[0.08em] uppercase transition-all cursor-pointer shadow-xs"
             id="hero-cta-portfolio"
           >
-            Browse Architecture Gallery
+            View portfolio
           </button>
         </motion.div>
       </div>
@@ -132,10 +130,10 @@ export function Hero({ onSectionChange }: HeroProps) {
             <div className="w-8 h-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-800 bg-white">
               <Zap className="w-4 h-4 text-slate-700" />
             </div>
-            <h3 className="font-sans text-xs uppercase tracking-[0.08em] text-slate-900 font-semibold">Sub-0.9s Page Load</h3>
+            <h3 className="font-sans text-xs uppercase tracking-[0.08em] text-slate-900 font-semibold">Website performance</h3>
           </div>
           <p className="text-xs text-slate-500 leading-relaxed pl-11 font-light">
-            Zero bloat, hand-tuned bundle sizes, and optimal caching policies to score a perfect 100 on Google Lighthouse.
+            We optimise images and load page features as needed so visitors can get to your content quickly.
           </p>
         </div>
 
@@ -144,10 +142,10 @@ export function Hero({ onSectionChange }: HeroProps) {
             <div className="w-8 h-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-800 bg-white">
               <MonitorSmartphone className="w-4 h-4 text-slate-700" />
             </div>
-            <h3 className="font-sans text-xs uppercase tracking-[0.08em] text-slate-900 font-semibold">Pixel-Perfect Layouts</h3>
+            <h3 className="font-sans text-xs uppercase tracking-[0.08em] text-slate-900 font-semibold">Responsive design</h3>
           </div>
           <p className="text-xs text-slate-500 leading-relaxed pl-11 font-light">
-            Tailored visual layouts scaling fluidly across absolute screens—from compact mobile tabs to expansive 5K studio monitors.
+            Menus, galleries and forms adapt to phones, tablets and desktop screens.
           </p>
         </div>
 
@@ -156,10 +154,10 @@ export function Hero({ onSectionChange }: HeroProps) {
             <div className="w-8 h-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-800 bg-white">
               <Shield className="w-4 h-4 text-slate-700" />
             </div>
-            <h3 className="font-sans text-xs uppercase tracking-[0.08em] text-slate-900 font-semibold">Real Data Architecture</h3>
+            <h3 className="font-sans text-xs uppercase tracking-[0.08em] text-slate-900 font-semibold">Custom software</h3>
           </div>
           <p className="text-xs text-slate-500 leading-relaxed pl-11 font-light">
-            Standard modern API structures, custom localStorage inquiries, and complete TypeScript safety. Genuine craftsmanship.
+            We connect enquiry forms, dashboards and databases to the tools your team uses.
           </p>
         </div>
       </div>

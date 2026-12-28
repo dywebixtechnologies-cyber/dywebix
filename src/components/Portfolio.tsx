@@ -318,7 +318,7 @@ export function Portfolio() {
               The team
             </span>
             <h3 className="font-display font-light text-2xl md:text-4xl tracking-tight text-slate-950 leading-tight">
-              The people behind <span className="font-serif italic font-normal text-slate-500">dywebixtech</span>.
+              The people behind <span className="font-serif italic font-normal text-slate-500">Dywebix Technologies</span>.
             </h3>
             <p className="mt-4 text-slate-500 text-sm leading-relaxed font-light">
               Drag, scroll or use the arrows to move through the cards.
