@@ -46,7 +46,7 @@ export function Showcase() {
           transition={{ duration: 0.6 }}
         >
           <span className="font-sans text-xs text-slate-400 uppercase tracking-[0.08em] block mb-3">
-            Why dywebixtech
+            Why Dywebix Technologies
           </span>
           <h2 className="font-display font-light text-3xl md:text-5xl tracking-tight text-slate-950 leading-[1.1]">
             Three pillars behind <span className="font-serif italic font-normal text-slate-500">every build</span>.

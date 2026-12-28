@@ -44,13 +44,10 @@ export function AboutUs() {
             A studio obsessed with <span className="font-serif italic font-normal text-slate-500">craft</span>.
           </h1>
           <p className="mt-6 text-slate-600 text-base md:text-lg leading-relaxed font-light max-w-2xl">
-            dywebixtech is an engineering-forward design studio building high-performance,
-            minimalist web experiences. We pair breathtaking visual design with lightning-fast,
-            type-safe React — crafted by hand, never templated.
+            Dywebix Technologies is a web design and software development studio based in Salem, Tamil Nadu. We design interfaces, build websites and develop software for businesses.
           </p>
           <p className="mt-4 text-slate-500 text-sm leading-relaxed font-light max-w-2xl">
-            From bespoke landing pages to interactive SaaS platforms, every project is built to
-            load in under a second, scale across every screen, and convert.
+            Our work ranges from portfolio sites and landing pages to e-commerce stores and SaaS dashboards.
           </p>
         </motion.div>
       </section>

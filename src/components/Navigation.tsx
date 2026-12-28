@@ -64,7 +64,7 @@ export function Navigation({ activeSection, onSectionChange }: NavigationProps) 
         </button>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden xl:flex items-center gap-8">
           {navItems.map((item) => {
             const isSelected = activeSection === item.id;
             return (
@@ -137,7 +137,7 @@ export function Navigation({ activeSection, onSectionChange }: NavigationProps) 
         {/* Mobile Nav Toggle */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden -mr-2 w-11 h-11 flex items-center justify-center text-slate-700 hover:text-black focus:outline-none"
+          className="xl:hidden -mr-2 w-11 h-11 flex items-center justify-center text-slate-700 hover:text-black focus:outline-none"
           aria-label="Toggle Menu"
           id="nav-mobile-toggle"
         >
@@ -152,7 +152,7 @@ export function Navigation({ activeSection, onSectionChange }: NavigationProps) 
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
           transition={{ duration: 0.2 }}
-          className="md:hidden absolute top-20 left-0 right-0 bg-[#F8F9FA] border-b border-slate-200 shadow-lg z-30"
+          className="xl:hidden absolute top-20 left-0 right-0 bg-[#F8F9FA] border-b border-slate-200 shadow-lg z-30"
           id="nav-mobile-dropdown"
         >
           <div className="px-6 py-8 flex flex-col gap-6">

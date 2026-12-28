@@ -13,9 +13,9 @@ import { createInquiry, listInquiries, listInquiriesFor } from '../lib/inquiries
 import { useAuth, isAuthConfigured } from '../context/AuthContext';
 
 // Studio WhatsApp contact (India, +91). Shown once a client has shared an idea.
-const WHATSAPP_NUMBER = '917397075166';
+const WHATSAPP_NUMBER = '919677834067';
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi! I just submitted a project idea on dywebixtech and would like to discuss it."
+  "Hi! I just submitted a project idea through the Dywebix Technologies website and would like to discuss it."
 )}`;
 
 interface ContactFormProps {
@@ -452,7 +452,7 @@ export function ContactForm({ selectedPresetService, onInquirySubmitted }: Conta
               <div className="border-t border-slate-900 pt-4 mt-6 flex items-center gap-2">
                 <Sparkles className="w-3.5 h-3.5 text-slate-500" />
                 <span className="text-xs text-slate-600 leading-none">
-                  dywebixtech Architecture Engine v4.1 (Standard Caching)
+                  Dywebix Technologies Architecture Engine v4.1 (Standard Caching)
                 </span>
               </div>
 
